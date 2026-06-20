@@ -1,0 +1,16 @@
+{
+  "name": "markdown-page-copier",
+  "version": "1.0.0",
+  "description": "Copy webpage content as clean Markdown optimized for LLMs.",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "^0.21.0",
+    "typescript": "^5.5.0",
+    "@types/chrome": "^0.0.268"
+  }
+}

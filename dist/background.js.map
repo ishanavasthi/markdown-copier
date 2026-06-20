@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../src/background.ts"],
+  "sourcesContent": ["chrome.runtime.onInstalled.addListener(() => {\n  console.log('Markdown Page Copier installed.');\n});\n"],
+  "mappings": "mBAAA,OAAO,QAAQ,YAAY,YAAY,IAAM,CAC3C,QAAQ,IAAI,iCAAiC,CAC/C,CAAC",
+  "names": []
+}

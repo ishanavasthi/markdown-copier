@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown Page Copier</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Markdown Copier</h1>
+      <div id="page-info" class="page-info"></div>
+    </header>
+
+    <div class="actions">
+      <button id="btn-copy-page" class="btn btn-primary">
+        <span class="icon">📄</span> Copy Entire Page
+      </button>
+      <button id="btn-copy-selection" class="btn btn-secondary hidden">
+        <span class="icon">✂️</span> Copy Selected Section
+      </button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div class="preview-container">
+      <label for="preview">Preview</label>
+      <textarea id="preview" readonly placeholder="Markdown preview will appear here..."></textarea>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
